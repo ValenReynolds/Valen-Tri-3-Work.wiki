@@ -2,7 +2,7 @@
 This is the Photography Student. Since OAth2 protects the username and password of the resource owner, we do not know the student name. Gathering a student name and class is a requirement from the photography instructor. Eventually we will need to ask the student to provide that information and tag their photos with a Text Enrichment A work around will be to require the student to name their folder with their student name, class year, and trimester. We may need to find out how to join the teacher to the student photography albums. Rather than creating a shareable album, the student can quite easily add the teacher manually, see [https://www.youtube.com/watch?v=u6_1No1ajVM ](https://www.youtube.com/watch?v=u6_1No1ajVM )either to specific photos or an entire album folder.
 
 ## Client Application
-This is our Photo Showcase website
+This is our Photoboard website that Photography students and teachers use.
 
 ## Authorization Server
 OATH2 uses accounts.google.com to get an authorization grant for our application to the resources we need
